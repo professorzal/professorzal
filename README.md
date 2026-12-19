@@ -4,14 +4,11 @@
 
 <br>
 
-<a href="https://t.me/mr_crkz">
-  <img src="https://img.shields.io/badge/creator-%40mr__crkz-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="creator">
+<a href="https://t.me/professorzal">
+  <img src="https://img.shields.io/badge/telegram-%40professorzal-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="telegram">
 </a>
-<a href="https://t.me/+F4lGYLLn12o0N2Rh">
-  <img src="https://img.shields.io/badge/channel-join-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="channel 1">
-</a>
-<a href="https://t.me/professor_zal_projects">
-  <img src="https://img.shields.io/badge/channel-professor__zal__projects-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="channel 2">
+<a href="https://t.me/profrdpshop">
+  <img src="https://img.shields.io/badge/channel-profrdpshop-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="channel">
 </a>
 
 </div>
@@ -20,10 +17,10 @@
 
 ### about
 
-python · · reverse engineering · automation.
+python · reverse engineering · automation.
 
 i build checkers, scrapers, memory tools, and small utilities.
-everything i publish lives on my channels first.
+everything i publish lives on my channel first.
 
 ---
 
@@ -32,9 +29,10 @@ everything i publish lives on my channels first.
 | repo | what it is |
 |------|------------|
 | [99rdp.com-checker](https://github.com/professorzal/99rdp.com-checker) | WHMCS credential checker · full capture · proxy rotation · rate-limit resilience |
-| [zal-numberland-checker](https://github.com/professorzal/zal-numberland-checker) | numberland credential checker · full capture · multi-threaded |
+| [zal_numberland_checker](https://github.com/professorzal/zal_numberland_checker) | numberland credential checker · full capture · multi-threaded |
 | [number4.im-checker](https://github.com/professorzal/number4.im-checker) | number4.im credential checker · full capture · proxy support |
 | [Hotmail-Outlook-Inboxer-](https://github.com/professorzal/Hotmail-Outlook-Inboxer-) | hotmail / outlook inbox reader · imap capture |
+| [ZAL-Mail-Access-Checker](https://github.com/professorzal/ZAL-Mail-Access-Checker) | mail access checker · credential validation |
 
 ---
 
